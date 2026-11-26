@@ -1,0 +1,4 @@
+site_name: Sensorless FOC ESC for a signle BLDC
+nav:
+  - Introduction: index.md
+  - Hardware: hardware.md

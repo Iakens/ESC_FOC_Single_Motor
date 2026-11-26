@@ -1,0 +1,21 @@
+#SOFTWARE
+# Environnements virtuels
+.venv
+
+
+
+#HARDWARE
+# Fichiers temporaires et verrous KiCad
+*.lck
+*.bak
+*.bck
+*_autosave-*
+*-backups/
+fp-info-cache
+
+# Fichiers de sortie
+gerber/
+*.zip
+*.pdf
+*.step
+*.wrl
